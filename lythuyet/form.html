@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+        1.form : hay còn gọi là biểu mẫu dùng để thu thập thông tin gửi dữ liệu 
+        lên sever 
+        2.Các thẻ (ELEMENT) trong FORM 
+            +form 
+            +label : nhãn dán 
+                - có giá trị thuộc tính for == giá trị thuộc tính ID trong input thì khi 
+                nhấn vào label sẽ tự động focus vào ô input 
+            +span : nhãn dán 
+            +input : ô nhập liệu hoặc chọn 
+                -Các thuộc tính trong input 
+                    + type : quy định kiểu nhập liệu , mặc định là type = text ,
+                        -password : ẩn giá trị nhập 
+                        -number : nhập số 
+                        -email : nhập đúng định dạng email 
+                        -date : ngày 
+                        -month : tháng 
+                        -time : thời gian 
+                        -color : màu 
+                        -button : nút bấm 
+                        -submit : nút gửi 
+                        -range : tiến trình 
+                        -reset : đưa về trang thái mặc định 
+                        -file : gửi file dữ liệu 
+                        -checkbox : chọn nhiều 
+                        -radio : chọn 1 trong nhiều 
+                    + name : xác định dữ liệu gửi lên sever 
+                    + placeholder : văn bản gợi ý trong ô nhập liệu 
+                    + value : giá trị khi gửi lên sever  
+                    + id : định danh cho elememt
+                    + disable : vô hiệu hóa không cho người dùng nhập vào 
+                    + required : bắt buộc người dùng phải nhập vào form dữ liệu 
+                +button : nút bấm gửi dữ liệu 
+                +select_option : lựa chọn trong nhiều giá trị 
+                +textarea : tạo ô nhập dữ liệu ( biểu mẫu)
+            3.các thuộc tính trong form (attributes || properties)
+            + action :xác định đại chỉ , nơi gửi dữ liệu
+            + method : phương thức gửi dữ liệu 
+                -GET :Khi gửi dữ liệu thì thông tin sẽ được đính kèm trên URL 
+                -POST : Khi gửi dữ liệu sẽ được đính kèm trong form data 
+
+    -->
+            <form action="">
+                <label for="long123">Email</label>
+                <input type="text" id="long123"> <br><br> 
+                <span>PASSWORD</span> 
+                <input required type="text">
+                <button>login</button>
+                danh sách : <select name="" id="">
+                        <option value="">tư vấn </option>
+                        <option value="">hello </option>
+                </select>
+                <br><br>
+                <input type="color" >
+                <span>TYPE=FILE</span>
+                <input type="file" multiple><br><br>
+
+                <input type="range" max="100" value="10">
+                <br><br>
+                <input type="date">
+                <br><br>
+                <p><input type="time"></p>
+                ghi chú : <textarea name="" id="" rows="3" cols="20"></textarea>
+            </form>
+</body>
+</html>
